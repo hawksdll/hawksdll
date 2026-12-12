@@ -1,0 +1,18 @@
+@import "tailwindcss" source(none);
+@source "./index.html";
+@source "./app.js";
+
+/* 設計系統：色彩與字體（對應原網頁的 tailwind.config） */
+@theme {
+  --color-warmbg: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-charcoal: #2C2C2C;
+  --color-muted: #6E6B66;
+  --color-bronze: #8C735B;
+  --color-bronzeDark: #735D48;
+  --color-sand: #EFECE6;
+
+  --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Noto Serif TC", "Cormorant Garamond", serif;
+  --font-enSerif: "Cormorant Garamond", Georgia, serif;
+}

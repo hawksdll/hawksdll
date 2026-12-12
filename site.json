@@ -1,0 +1,96 @@
+{
+  "domain": "",
+  "brand": {
+    "zh": "霍克空間設計",
+    "en": "HAWK SPACE DESIGN"
+  },
+  "seo": {
+    "title": "霍克空間設計 HAWK SPACE DESIGN | 現代極簡室內設計",
+    "description": "霍克空間設計 HAWK SPACE DESIGN 專注現代住宅、精品商業空間與辦公環境的室內設計，以自然光影與真實材質，打造寧靜從容的生活場域。",
+    "ogImage": ""
+  },
+  "projectsPage": {
+    "eyebrow": "Selected Works",
+    "title": "精選空間作品",
+    "intro": "我們相信空間是光線、材質與居住者日常交織的容器。點擊任一作品預覽圖，探索完整空間設計理念與多角度實景攝影。",
+    "order": "asc"
+  },
+  "about": {
+    "eyebrow": "About Hawk Space Design",
+    "headline": "以光影雕琢生活尺度，\n讓建築回歸純粹與寧靜。",
+    "paragraphs": [
+      "霍克空間設計（HAWK SPACE DESIGN）成立於 2016 年，致力於現代住宅、精品商業空間與當代辦公環境的整合設計。我們摒棄繁複多餘的裝飾語彙，專注於動線比例的梳理、自然採光的引入，以及天然石材、實木與礦物塗料的真實肌理。",
+      "對我們而言，好的設計不僅是視覺上的美學呈現，更是能夠隨時間沉澱、貼合居住者生活習慣與情感溫度的有機場域。"
+    ],
+    "stats": [
+      {
+        "value": "10+",
+        "label": "年空間美學實務"
+      },
+      {
+        "value": "140+",
+        "label": "完成委託專案"
+      }
+    ],
+    "image": {
+      "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "alt": "霍克空間設計工作室美學空間",
+      "badge": "光影 · 材質 · 尺度"
+    },
+    "process": {
+      "eyebrow": "Service Process",
+      "title": "專業設計與工程服務流程",
+      "note": "透明化階段把關，確保設計完美落地",
+      "steps": [
+        {
+          "title": "初步諮詢與丈量",
+          "text": "深入了解生活習慣、家庭成員與預算需求，親赴現場進行精密雷射放樣丈量與屋況評估。"
+        },
+        {
+          "title": "概念提案與平面配置",
+          "text": "規劃最佳空間動線與機能配置圖，提出美學風格情緒板（Moodboard）與初步材質方向。"
+        },
+        {
+          "title": "3D 渲染與工程報價",
+          "text": "繪製擬真 3D 空間透視圖與完整施工立面大樣圖，提供條列清晰、透明無隱藏費用的工程預算書。"
+        },
+        {
+          "title": "施工監造與軟裝佈置",
+          "text": "專任設計師與工務團隊定期巡檢品管，同步挑選家具、燈飾與窗簾軟裝，統籌進場定位。"
+        },
+        {
+          "title": "完工驗收與保固",
+          "text": "全室細清後陪同逐項點交驗收，提供一年工程保固與終身售後諮詢，陪伴您的美好日常。"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "title": "預約專屬設計諮詢",
+    "intro": "無論是新成屋規劃、老屋翻新或商業品牌空間打造，歡迎直接來電或來信與我們聯繫，我們將由專人與您接洽。",
+    "studioName": "霍克空間設計 HAWK SPACE DESIGN",
+    "studioTag": "TAIPEI ARCHITECTURE & INTERIOR DESIGN",
+    "phone": "+886 (02) 2708-9420",
+    "email": "hello@lumestudio.tw",
+    "hours": "週一至週五 09:30 – 18:30（週末採預約制）",
+    "socials": [
+      {
+        "name": "Instagram",
+        "url": ""
+      },
+      {
+        "name": "Facebook",
+        "url": ""
+      },
+      {
+        "name": "Behance",
+        "url": ""
+      }
+    ]
+  },
+  "footer": {
+    "license": "建築物室內裝修業登記證字號 40E2012889",
+    "copyright": "© 2026 HAWK SPACE DESIGN INTERIOR ARCHITECTURE. ALL RIGHTS RESERVED."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hawk-space-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "霍克空間設計 HAWK SPACE DESIGN 官方網站（GitHub Pages 靜態網站）",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs",
+    "new": "node scripts/new-project.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "sharp": "^0.34.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--@HEAD-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+  <!--@STYLES-->
+</head>
+<body class="bg-warmbg text-charcoal min-h-screen flex flex-col selection:bg-bronze/20 selection:text-charcoal">
+
+  <!-- 頂部固定導覽列 -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-warmbg/85 backdrop-blur-md border-b border-sand">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      <a href="#/" class="group flex items-center gap-3" aria-label="回到作品首頁">
+        <div class="w-8 h-8 rounded-xs border border-bronze/60 flex items-center justify-center overflow-hidden">
+          <div class="w-3.5 h-3.5 bg-bronze/20 group-hover:bg-bronze transition-colors duration-500"></div>
+        </div>
+        <div>
+          <span id="brandZh" class="block font-serif text-lg sm:text-xl tracking-widest text-charcoal font-semibold leading-none"></span>
+          <span id="brandEn" class="block font-enSerif text-[11px] tracking-[0.28em] text-bronze uppercase mt-1"></span>
+        </div>
+      </a>
+
+      <nav aria-label="主要導覽" class="hidden sm:flex items-center space-x-8 md:space-x-12 text-sm tracking-widest">
+        <a href="#/" data-route="projects" class="nav-link">作品介紹 <span class="font-enSerif text-xs ml-0.5">Projects</span></a>
+        <a href="#/about" data-route="about" class="nav-link">公司簡介 <span class="font-enSerif text-xs ml-0.5">About</span></a>
+        <a href="#/contact" data-route="contact" class="nav-link">聯絡我們 <span class="font-enSerif text-xs ml-0.5">Contact</span></a>
+      </nav>
+
+      <button type="button" id="mobileMenuBtn" aria-label="開啟選單" aria-expanded="false" aria-controls="mobileNavPanel"
+        class="sm:hidden p-2.5 rounded-lg text-charcoal hover:bg-sand/60 transition-colors">
+        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 7.5h16.5M3.75 12h16.5m-16.5 4.5h16.5" />
+        </svg>
+        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileNavPanel" class="hidden sm:hidden bg-surface border-b border-sand px-6 py-5 space-y-4 shadow-xs">
+      <a href="#/" data-route="projects" class="mobile-link block py-2 text-base tracking-widest">作品介紹 <span class="font-enSerif text-xs text-muted ml-2">Projects</span></a>
+      <a href="#/about" data-route="about" class="mobile-link block py-2 text-base tracking-widest">公司簡介 <span class="font-enSerif text-xs text-muted ml-2">About</span></a>
+      <a href="#/contact" data-route="contact" class="mobile-link block py-2 text-base tracking-widest">聯絡我們 <span class="font-enSerif text-xs text-muted ml-2">Contact</span></a>
+    </div>
+  </header>
+
+  <main class="flex-grow pt-20">
+    <noscript>
+      <p class="p-10 text-center text-muted">此網站需要啟用 JavaScript 才能瀏覽，請開啟瀏覽器的 JavaScript 功能。</p>
+    </noscript>
+
+    <!-- 作品介紹 -->
+    <section id="view-projects" class="tab-view max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-16 lg:py-20">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-10 border-b border-sand">
+        <div class="max-w-2xl">
+          <p id="projEyebrow" class="font-enSerif text-sm tracking-[0.25em] text-bronze uppercase mb-2"></p>
+          <h1 id="projTitle" class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-wider text-charcoal leading-tight"></h1>
+          <p id="projIntro" class="mt-4 text-sm sm:text-base text-muted leading-relaxed font-light"></p>
+        </div>
+      </div>
+      <div id="projectsGrid" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12"></div>
+    </section>
+
+    <!-- 公司簡介（由 site.json 產生） -->
+    <section id="view-about" class="tab-view max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-16 lg:py-20"></section>
+
+    <!-- 聯絡我們（由 site.json 產生） -->
+    <section id="view-contact" class="tab-view max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-16 lg:py-20"></section>
+  </main>
+
+  <footer class="border-t border-sand bg-surface/60 mt-16">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+        <span id="footBrand" class="font-serif text-sm text-charcoal tracking-widest"></span>
+        <span id="footSep" aria-hidden="true">|</span>
+        <span id="footLicense"></span>
+      </div>
+      <p id="footCopy" class="font-enSerif tracking-wider text-center"></p>
+    </div>
+  </footer>
+
+  <!-- 作品詳情彈窗 -->
+  <div id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+       class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 lg:p-10 bg-charcoal/75 backdrop-blur-xs opacity-0 transition-opacity duration-300">
+    <div id="modalBackdrop" class="absolute inset-0"></div>
+
+    <div id="modalDialog" class="relative z-10 w-full max-w-6xl max-h-[92vh] bg-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col transform scale-95 transition-transform duration-300">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-sand bg-surface shrink-0">
+        <div class="flex items-center gap-3">
+          <span id="modalLocationTop" class="text-xs text-muted hidden sm:inline"></span>
+        </div>
+        <button type="button" id="modalClose" aria-label="關閉作品詳情"
+          class="p-2 rounded-full text-charcoal hover:bg-warmbg hover:text-bronze transition-colors flex items-center gap-1.5 text-xs tracking-wider">
+          <span class="hidden sm:inline">關閉 (ESC)</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="modalScroll" class="overflow-y-auto p-6 sm:p-8 lg:p-10 space-y-10">
+        <div class="space-y-4">
+          <div id="galleryStage" class="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-xl overflow-hidden bg-warmbg">
+            <img id="modalMainImage" src="" alt="" class="w-full h-full object-cover transition-opacity duration-300" />
+            <div id="modalImageCaption" class="absolute bottom-4 left-4 max-w-[calc(100%-5rem)] bg-charcoal/80 backdrop-blur-xs text-surface px-4 py-1.5 rounded-lg text-xs tracking-wider"></div>
+            <button type="button" id="galleryPrev" aria-label="上一張照片"
+              class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface/85 hover:bg-surface text-charcoal flex items-center justify-center shadow-md transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg>
+            </button>
+            <button type="button" id="galleryNext" aria-label="下一張照片"
+              class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface/85 hover:bg-surface text-charcoal flex items-center justify-center shadow-md transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+            </button>
+          </div>
+          <div id="modalThumbnails" class="grid grid-cols-4 sm:grid-cols-5 gap-3"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 pt-4 border-t border-sand">
+          <div class="lg:col-span-7 space-y-4">
+            <h2 id="modalTitle" class="font-serif text-2xl sm:text-3xl text-charcoal tracking-wide"></h2>
+            <p id="modalSubtitle" class="font-enSerif text-sm text-bronze tracking-widest uppercase"></p>
+            <div id="modalDescription" class="pt-2 text-sm sm:text-base text-muted leading-loose font-light space-y-4"></div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="bg-warmbg p-6 sm:p-7 rounded-xl border border-sand space-y-4">
+              <h3 class="font-serif text-lg text-charcoal pb-3 border-b border-sand">空間基本規格</h3>
+              <dl id="modalSpecs" class="space-y-3.5 text-sm"></dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastNotice" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden bg-charcoal text-surface px-5 py-3 rounded-lg shadow-lg text-xs tracking-wider max-w-[calc(100vw-3rem)]"></div>
+
+  <!--@DATA-->
+</body>
+</html>
